@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 06:41",
- "total": 1099,
+ "updated": "2026-11-30 22:11",
+ "total": 1102,
  "leads": [
   {
    "isim": "Khalaf Ahmad Al Habtoor",
@@ -14284,6 +14284,45 @@
    "sektor": "information technology",
    "email": "",
    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saab%20Somhoon%20BQX",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Muhamed Elnaggar",
+   "rol": "Founder",
+   "sirket": "AnalyseZ",
+   "ulke": "Suudi Arabistan",
+   "sektor": "",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Muhamed%20Elnaggar%20AnalyseZ",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Raphaël Peyret",
+   "rol": "Founder",
+   "sirket": "SHA/RP",
+   "ulke": "BAE",
+   "sektor": "",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rapha%C3%ABl%20Peyret%20SHA/RP",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Khalil Aljurdabi",
+   "rol": "Founder",
+   "sirket": "Mlath Alaml for Art Production",
+   "ulke": "Bahreyn",
+   "sektor": "media production",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Khalil%20Aljurdabi%20Mlath%20Alaml%20for%20Art%20Production",
    "web": "",
    "kaynak": "wikidata",
    "kabul": "none",
