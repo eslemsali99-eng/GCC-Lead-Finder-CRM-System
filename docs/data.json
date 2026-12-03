@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 13:03",
- "total": 1104,
+ "updated": "2026-12-03 17:16",
+ "total": 1106,
  "leads": [
   {
    "isim": "Khalaf Ahmad Al Habtoor",
@@ -14349,6 +14349,32 @@
    "sektor": "retail",
    "email": "",
    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Abdussalam%20Hassan%20Al%20Telal%20Gents%20Fashion",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Neeraj Gupta",
+   "rol": "Founder",
+   "sirket": "Salonist Software",
+   "ulke": "Suudi Arabistan",
+   "sektor": "",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Neeraj%20Gupta%20Salonist%20Software",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Mir Mohammed Raza",
+   "rol": "Founder",
+   "sirket": "Raza Gems LLC",
+   "ulke": "BAE",
+   "sektor": "jewelry",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mir%20Mohammed%20Raza%20Raza%20Gems%20LLC",
    "web": "",
    "kaynak": "wikidata",
    "kabul": "none",
