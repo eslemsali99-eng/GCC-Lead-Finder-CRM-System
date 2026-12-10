@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 20:12",
- "total": 1115,
+ "updated": "2026-12-10 09:23",
+ "total": 1118,
  "leads": [
   {
    "isim": "Khalaf Ahmad Al Habtoor",
@@ -14492,6 +14492,45 @@
    "sektor": "",
    "email": "",
    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Helen%20Kareva%20SpeakUp",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Saleem Karsaz",
+   "rol": "CEO",
+   "sirket": "Aeon & Trisl",
+   "ulke": "BAE",
+   "sektor": "real estate industry",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saleem%20Karsaz%20Aeon%20%26%20Trisl",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Fahad Alburaikan",
+   "rol": "Founder",
+   "sirket": "Alitqan Legal Group",
+   "ulke": "Kuveyt",
+   "sektor": "",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Fahad%20Alburaikan%20Alitqan%20Legal%20Group",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Sultan Alqahtani",
+   "rol": "Founder",
+   "sirket": "Alitqan Legal Group",
+   "ulke": "Kuveyt",
+   "sektor": "",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sultan%20Alqahtani%20Alitqan%20Legal%20Group",
    "web": "",
    "kaynak": "wikidata",
    "kabul": "none",
