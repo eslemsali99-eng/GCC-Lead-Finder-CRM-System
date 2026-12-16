@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 09:45",
- "total": 1128,
+ "updated": "2026-12-16 05:42",
+ "total": 1129,
  "leads": [
   {
    "isim": "Khalaf Ahmad Al Habtoor",
@@ -14661,6 +14661,19 @@
    "sektor": "",
    "email": "",
    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Nawal%20Al%20Alem%20Tadawi%20Training%20Center",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Nawal Al Alem",
+   "rol": "Businessperson",
+   "sirket": "Hamad Medical Corporation",
+   "ulke": "Katar",
+   "sektor": "",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Nawal%20Al%20Alem%20Hamad%20Medical%20Corporation",
    "web": "",
    "kaynak": "wikidata",
    "kabul": "none",
