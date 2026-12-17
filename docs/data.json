@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 23:56",
- "total": 1129,
+ "updated": "2026-12-17 05:02",
+ "total": 1133,
  "leads": [
   {
    "isim": "Khalaf Ahmad Al Habtoor",
@@ -14674,6 +14674,58 @@
    "sektor": "",
    "email": "",
    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Nawal%20Al%20Alem%20Hamad%20Medical%20Corporation",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Abd al-Rahman Fakih",
+   "rol": "Founder",
+   "sirket": "Al Tazaj",
+   "ulke": "Suudi Arabistan",
+   "sektor": "quick service restaurant sector",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Abd%20al-Rahman%20Fakih%20Al%20Tazaj",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Endre Opdal",
+   "rol": "Founder",
+   "sirket": "Savanna Sunrise",
+   "ulke": "BAE",
+   "sektor": "digital marketing",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Endre%20Opdal%20Savanna%20Sunrise",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Håvar Bauck",
+   "rol": "Founder",
+   "sirket": "Savanna Sunrise",
+   "ulke": "BAE",
+   "sektor": "digital marketing",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=H%C3%A5var%20Bauck%20Savanna%20Sunrise",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Sindre Ottesen",
+   "rol": "Board Member",
+   "sirket": "Savanna Sunrise",
+   "ulke": "BAE",
+   "sektor": "digital marketing",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sindre%20Ottesen%20Savanna%20Sunrise",
    "web": "",
    "kaynak": "wikidata",
    "kabul": "none",
