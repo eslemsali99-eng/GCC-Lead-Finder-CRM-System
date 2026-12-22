@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 05:54",
- "total": 1138,
+ "updated": "2026-12-22 13:45",
+ "total": 1140,
  "leads": [
   {
    "isim": "Khalaf Ahmad Al Habtoor",
@@ -14791,6 +14791,32 @@
    "sektor": "",
    "email": "",
    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Khaldoon%20Al%20Mubarak%20L%27imad%20Holding",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "ABDULAZIZ GHANIM Alghanim",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "Suudi Arabistan",
+   "sektor": "",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ABDULAZIZ%20GHANIM%20Alghanim",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Astafa Ali",
+   "rol": "CEO",
+   "sirket": "Finova Solutions",
+   "ulke": "BAE",
+   "sektor": "artificial intelligence",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Astafa%20Ali%20Finova%20Solutions",
    "web": "",
    "kaynak": "wikidata",
    "kabul": "none",
