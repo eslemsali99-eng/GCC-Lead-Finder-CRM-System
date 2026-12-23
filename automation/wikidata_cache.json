@@ -1,5 +1,5 @@
 {
- "ts": 1797946613.841837,
+ "ts": 1798018780.847923,
  "people": [
   {
    "isim": "Abdulrahman Abumalih",
@@ -1514,6 +1514,13 @@
    "sektor": ""
   },
   {
+   "isim": "Hussein Al-Ja'ba",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "Suudi Arabistan",
+   "sektor": ""
+  },
+  {
    "isim": "Abd al-Rahman Fakih",
    "rol": "Businessperson",
    "sirket": "",
@@ -1549,28 +1556,21 @@
    "sektor": ""
   },
   {
-   "isim": "Enji Al-Ghazzawi",
-   "rol": "Banker",
-   "sirket": "",
-   "ulke": "Suudi Arabistan",
-   "sektor": ""
-  },
-  {
-   "isim": "Deena Al Faris",
+   "isim": "Lama Al-Sulaiman",
    "rol": "Businessperson",
    "sirket": "",
    "ulke": "Suudi Arabistan",
    "sektor": ""
   },
   {
-   "isim": "Fareeda Al-Farisi",
+   "isim": "Lina K. Almaeena",
    "rol": "Businessperson",
    "sirket": "",
    "ulke": "Suudi Arabistan",
    "sektor": ""
   },
   {
-   "isim": "Nashwa Taher",
+   "isim": "Rasha Hefzi",
    "rol": "Businessperson",
    "sirket": "",
    "ulke": "Suudi Arabistan",
@@ -1899,13 +1899,6 @@
    "sektor": ""
   },
   {
-   "isim": "Hussein Al-Ja'ba",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "Suudi Arabistan",
-   "sektor": ""
-  },
-  {
    "isim": "Bandar Madkhali",
    "rol": "Businessperson",
    "sirket": "",
@@ -1913,14 +1906,21 @@
    "sektor": ""
   },
   {
-   "isim": "Lama Al-Sulaiman",
+   "isim": "Enji Al-Ghazzawi",
+   "rol": "Banker",
+   "sirket": "",
+   "ulke": "Suudi Arabistan",
+   "sektor": ""
+  },
+  {
+   "isim": "Deena Al Faris",
    "rol": "Businessperson",
    "sirket": "",
    "ulke": "Suudi Arabistan",
    "sektor": ""
   },
   {
-   "isim": "Lina K. Almaeena",
+   "isim": "Fareeda Al-Farisi",
    "rol": "Businessperson",
    "sirket": "",
    "ulke": "Suudi Arabistan",
@@ -1934,7 +1934,7 @@
    "sektor": ""
   },
   {
-   "isim": "Rasha Hefzi",
+   "isim": "Nashwa Taher",
    "rol": "Businessperson",
    "sirket": "",
    "ulke": "Suudi Arabistan",
@@ -2550,6 +2550,13 @@
    "sektor": "mergers and acquisitions"
   },
   {
+   "isim": "Omar Gull",
+   "rol": "Founder",
+   "sirket": "Cledor",
+   "ulke": "BAE",
+   "sektor": "real estate development"
+  },
+  {
    "isim": "Sarah Koben",
    "rol": "Founder",
    "sirket": "Saint Objets",
@@ -2578,18 +2585,11 @@
    "sektor": "strategic communication"
   },
   {
-   "isim": "Hanane Benkhallouk",
+   "isim": "Ibrahim Kedir",
    "rol": "Founder",
-   "sirket": "Sustain Leadership Consultancy",
+   "sirket": "Jedda Star",
    "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Hanane Benkhallouk",
-   "rol": "Founder",
-   "sirket": "Tawazoun",
-   "ulke": "BAE",
-   "sektor": ""
+   "sektor": "automotive industry"
   },
   {
    "isim": "Neill Frank",
@@ -2627,6 +2627,13 @@
    "sektor": ""
   },
   {
+   "isim": "Kalpesh Desai",
+   "rol": "Founder",
+   "sirket": "Agile Financial Technologies",
+   "ulke": "BAE",
+   "sektor": "insurtech"
+  },
+  {
    "isim": "Naser Taher",
    "rol": "Founder",
    "sirket": "MultiBank Group",
@@ -2662,20 +2669,6 @@
    "sektor": "luxury good"
   },
   {
-   "isim": "Ahmed Obaid AlMansoori",
-   "rol": "Founder",
-   "sirket": "Holocaust Memorial Gallery in Dubai",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Ahmed Obaid AlMansoori",
-   "rol": "Founder",
-   "sirket": "Crossroad of Civilizations Museum",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
    "isim": "Ahmad Alnaji",
    "rol": "Founder",
    "sirket": "Sarab Art Production",
@@ -2683,25 +2676,25 @@
    "sektor": "photography"
   },
   {
-   "isim": "Julian Sperring-Toy",
+   "isim": "Nadeem Akhtar",
    "rol": "Founder",
-   "sirket": "Ventariom Global",
+   "sirket": "Crickslab",
    "ulke": "BAE",
-   "sektor": "financial adviser"
+   "sektor": "sports technology"
   },
   {
-   "isim": "Mondoir",
+   "isim": "Usman Arshaad",
    "rol": "Founder",
-   "sirket": "Mondoir gallery",
+   "sirket": "Crickslab",
    "ulke": "BAE",
-   "sektor": ""
+   "sektor": "sports technology"
   },
   {
-   "isim": "Sunil John",
+   "isim": "Galina Chervyakova Calmon De Siqueira",
    "rol": "Founder",
-   "sirket": "asda'a bcw",
+   "sirket": "Neurovexis – Digital E-Commerce Platform",
    "ulke": "BAE",
-   "sektor": "public relations"
+   "sektor": "e-commerce"
   },
   {
    "isim": "Arthur Dell",
@@ -2709,6 +2702,20 @@
    "sirket": "DELLIGHT.AI",
    "ulke": "BAE",
    "sektor": "artificial intelligence"
+  },
+  {
+   "isim": "Anup Narayanan",
+   "rol": "Founder",
+   "sirket": "Security Quotient",
+   "ulke": "BAE",
+   "sektor": "privacy"
+  },
+  {
+   "isim": "Anand Meena",
+   "rol": "Founder",
+   "sirket": "BlueMint Services",
+   "ulke": "BAE",
+   "sektor": "marketing"
   },
   {
    "isim": "Lavanya Vikram",
@@ -2739,13 +2746,6 @@
    "sektor": ""
   },
   {
-   "isim": "Amir Soleymani",
-   "rol": "Founder",
-   "sirket": "Mondoir gallery",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
    "isim": "Safi Ghauri",
    "rol": "Founder",
    "sirket": "Esquare Legal",
@@ -2758,13 +2758,6 @@
    "sirket": "SPARQ",
    "ulke": "BAE",
    "sektor": "video game industry"
-  },
-  {
-   "isim": "Jordan Lee",
-   "rol": "Founder",
-   "sirket": "AI Acquisition",
-   "ulke": "BAE",
-   "sektor": "business-to-business"
   },
   {
    "isim": "Selima Sfar",
@@ -2837,27 +2830,6 @@
    "sektor": "photography"
   },
   {
-   "isim": "Suhail al-Abdool",
-   "rol": "Founder",
-   "sirket": "Al Abdool",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Horst Jicha",
-   "rol": "Founder",
-   "sirket": "USI Tech",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Joao Severino",
-   "rol": "Founder",
-   "sirket": "USI Tech",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
    "isim": "Amir Syeed",
    "rol": "Founder",
    "sirket": "Animated Times",
@@ -2879,6 +2851,13 @@
    "sektor": "video game industry"
   },
   {
+   "isim": "Khabib Nurmagomedov",
+   "rol": "Founder",
+   "sirket": "Send Location",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
    "isim": "Daniel Spatari",
    "rol": "Founder",
    "sirket": "Ghost Revenue",
@@ -2886,18 +2865,11 @@
    "sektor": "software industry"
   },
   {
-   "isim": "Ambreen Qureshi",
+   "isim": "Anwesha Bose",
    "rol": "Founder",
-   "sirket": "Amber Homes",
+   "sirket": "BlueMint Services",
    "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Saad Waqas",
-   "rol": "Founder",
-   "sirket": "Amber Homes",
-   "ulke": "BAE",
-   "sektor": ""
+   "sektor": "marketing"
   },
   {
    "isim": "Kavita Tiwari",
@@ -2907,20 +2879,6 @@
    "sektor": "e-commerce"
   },
   {
-   "isim": "Venizelos G. Gavrilakis",
-   "rol": "Founder",
-   "sirket": "Venis Studios",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Vaia A. Karagianni",
-   "rol": "Founder",
-   "sirket": "Venis Studios",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
    "isim": "Nadiya Albishchenko",
    "rol": "Founder",
    "sirket": "INAS ExIm LLC",
@@ -2928,37 +2886,23 @@
    "sektor": "food trade"
   },
   {
-   "isim": "Jose Mohan",
+   "isim": "Hanane Benkhallouk",
    "rol": "Founder",
-   "sirket": "Middle East Professional Boxing",
+   "sirket": "Sustain Leadership Consultancy",
    "ulke": "BAE",
    "sektor": ""
   },
   {
-   "isim": "Akylzhan Raissov",
+   "isim": "Hanane Benkhallouk",
    "rol": "Founder",
-   "sirket": "YallaMedia",
+   "sirket": "Tawazoun",
    "ulke": "BAE",
    "sektor": ""
   },
   {
-   "isim": "Akylzhan Raissov",
+   "isim": "Divyank Turakhia",
    "rol": "Founder",
-   "sirket": "Yalla Influencers",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Ibrahim Kedir",
-   "rol": "Founder",
-   "sirket": "Jedda Star",
-   "ulke": "BAE",
-   "sektor": "automotive industry"
-  },
-  {
-   "isim": "Husain Al Ali",
-   "rol": "Founder",
-   "sirket": "Husain Al Ali Advocates & Legal Consultants",
+   "sirket": "Media.net",
    "ulke": "BAE",
    "sektor": ""
   },
@@ -3068,6 +3012,20 @@
    "sektor": ""
   },
   {
+   "isim": "Ahmed Obaid AlMansoori",
+   "rol": "Founder",
+   "sirket": "Holocaust Memorial Gallery in Dubai",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Ahmed Obaid AlMansoori",
+   "rol": "Founder",
+   "sirket": "Crossroad of Civilizations Museum",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
    "isim": "Wassim Slaiby",
    "rol": "Founder",
    "sirket": "Universal Music MENA",
@@ -3075,11 +3033,18 @@
    "sektor": ""
   },
   {
-   "isim": "Nadeem Akhtar",
+   "isim": "Ulugbek Yuldashev",
    "rol": "Founder",
-   "sirket": "Crickslab",
+   "sirket": "Awok",
    "ulke": "BAE",
-   "sektor": "sports technology"
+   "sektor": "e-commerce"
+  },
+  {
+   "isim": "Julian Sperring-Toy",
+   "rol": "Founder",
+   "sirket": "Ventariom Global",
+   "ulke": "BAE",
+   "sektor": "financial adviser"
   },
   {
    "isim": "Mir Mohammed Raza",
@@ -3089,11 +3054,18 @@
    "sektor": "jewelry"
   },
   {
-   "isim": "Usman Arshaad",
+   "isim": "Mondoir",
    "rol": "Founder",
-   "sirket": "Crickslab",
+   "sirket": "Mondoir gallery",
    "ulke": "BAE",
-   "sektor": "sports technology"
+   "sektor": ""
+  },
+  {
+   "isim": "Sunil John",
+   "rol": "Founder",
+   "sirket": "asda'a bcw",
+   "ulke": "BAE",
+   "sektor": "public relations"
   },
   {
    "isim": "Mohammed bin Rashid Al Maktoum",
@@ -3117,32 +3089,11 @@
    "sektor": ""
   },
   {
-   "isim": "Jérôme Aupin",
-   "rol": "Founder",
-   "sirket": "JAUPIN",
-   "ulke": "BAE",
-   "sektor": "eyewear"
-  },
-  {
-   "isim": "Paul Templeton",
-   "rol": "Founder",
-   "sirket": "Templeton Global Search",
-   "ulke": "BAE",
-   "sektor": "mining"
-  },
-  {
    "isim": "Malini N. Menon",
    "rol": "Founder",
    "sirket": "ABLF alumni network",
    "ulke": "BAE",
    "sektor": ""
-  },
-  {
-   "isim": "Nejc Soklic",
-   "rol": "Founder",
-   "sirket": "Dubai Prod",
-   "ulke": "BAE",
-   "sektor": "marketing"
   },
   {
    "isim": "Monir Islam",
@@ -3180,20 +3131,6 @@
    "sektor": ""
   },
   {
-   "isim": "Remoca Yiran Shi",
-   "rol": "Founder",
-   "sirket": "WeCarbon",
-   "ulke": "BAE",
-   "sektor": "artificial intelligence"
-  },
-  {
-   "isim": "Eric Yingchao Ma",
-   "rol": "Founder",
-   "sirket": "WeCarbon",
-   "ulke": "BAE",
-   "sektor": "artificial intelligence"
-  },
-  {
    "isim": "Juma Al Majid",
    "rol": "Founder",
    "sirket": "Juma AI-Majid Center for Culture and Heritage",
@@ -3208,11 +3145,25 @@
    "sektor": "real estate industry"
   },
   {
+   "isim": "Amir Soleymani",
+   "rol": "Founder",
+   "sirket": "Mondoir gallery",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
    "isim": "Anna Hazlett",
    "rol": "Founder",
    "sirket": "AzurX",
    "ulke": "BAE",
    "sektor": ""
+  },
+  {
+   "isim": "Jordan Lee",
+   "rol": "Founder",
+   "sirket": "AI Acquisition",
+   "ulke": "BAE",
+   "sektor": "business-to-business"
   },
   {
    "isim": "Mariane Nunes",
@@ -3243,13 +3194,6 @@
    "sektor": "software engineering"
   },
   {
-   "isim": "Eric P. Xing",
-   "rol": "Founder",
-   "sirket": "Institute of Foundation Models",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
    "isim": "Elliott Panam-Moody",
    "rol": "Founder",
    "sirket": "The Brand Identity",
@@ -3271,9 +3215,23 @@
    "sektor": ""
   },
   {
-   "isim": "Denis Salatin",
+   "isim": "Suhail al-Abdool",
    "rol": "Founder",
-   "sirket": "Tolmete",
+   "sirket": "Al Abdool",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Horst Jicha",
+   "rol": "Founder",
+   "sirket": "USI Tech",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Joao Severino",
+   "rol": "Founder",
+   "sirket": "USI Tech",
    "ulke": "BAE",
    "sektor": ""
   },
@@ -3281,13 +3239,6 @@
    "isim": "Helen Kareva",
    "rol": "Founder",
    "sirket": "SpeakUp",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Antonio De Rosa",
-   "rol": "Founder",
-   "sirket": "ADR Studio",
    "ulke": "BAE",
    "sektor": ""
   },
@@ -3320,13 +3271,6 @@
    "sektor": "hospitality industry"
   },
   {
-   "isim": "Khalil Alsalim",
-   "rol": "Founder",
-   "sirket": "Ravinaro",
-   "ulke": "BAE",
-   "sektor": "artificial intelligence"
-  },
-  {
    "isim": "Etibar Eyyub",
    "rol": "Founder",
    "sirket": "2Rivers",
@@ -3334,30 +3278,65 @@
    "sektor": "petroleum trading"
   },
   {
-   "isim": "Yazan Al Assadi",
+   "isim": "Sultan bin Mohamed Al-Qasimi",
    "rol": "Founder",
-   "sirket": "Taron Media",
+   "sirket": "Al Qasimia University",
    "ulke": "BAE",
    "sektor": ""
   },
   {
-   "isim": "Fahed Bizzari",
+   "isim": "Ambreen Qureshi",
    "rol": "Founder",
-   "sirket": "Bellamy Alden",
+   "sirket": "Amber Homes",
    "ulke": "BAE",
-   "sektor": "business and other management consultancy activities"
+   "sektor": ""
   },
   {
-   "isim": "Omar Gull",
+   "isim": "Saad Waqas",
    "rol": "Founder",
-   "sirket": "Cledor",
+   "sirket": "Amber Homes",
    "ulke": "BAE",
-   "sektor": "real estate development"
+   "sektor": ""
   },
   {
-   "isim": "Divyank Turakhia",
+   "isim": "Venizelos G. Gavrilakis",
    "rol": "Founder",
-   "sirket": "Media.net",
+   "sirket": "Venis Studios",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Vaia A. Karagianni",
+   "rol": "Founder",
+   "sirket": "Venis Studios",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Jose Mohan",
+   "rol": "Founder",
+   "sirket": "Middle East Professional Boxing",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Akylzhan Raissov",
+   "rol": "Founder",
+   "sirket": "YallaMedia",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Akylzhan Raissov",
+   "rol": "Founder",
+   "sirket": "Yalla Influencers",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Husain Al Ali",
+   "rol": "Founder",
+   "sirket": "Husain Al Ali Advocates & Legal Consultants",
    "ulke": "BAE",
    "sektor": ""
   },
@@ -3390,13 +3369,6 @@
    "sektor": "automotive industry"
   },
   {
-   "isim": "Kalpesh Desai",
-   "rol": "Founder",
-   "sirket": "Agile Financial Technologies",
-   "ulke": "BAE",
-   "sektor": "insurtech"
-  },
-  {
    "isim": "Sunny Varkey",
    "rol": "Founder",
    "sirket": "GEMS Education",
@@ -3409,13 +3381,6 @@
    "sirket": "Emaar Properties",
    "ulke": "BAE",
    "sektor": "real estate development"
-  },
-  {
-   "isim": "Ulugbek Yuldashev",
-   "rol": "Founder",
-   "sirket": "Awok",
-   "ulke": "BAE",
-   "sektor": "e-commerce"
   },
   {
    "isim": "Mohammed bin Rashid Al Maktoum",
@@ -3439,13 +3404,6 @@
    "sektor": ""
   },
   {
-   "isim": "Galina Chervyakova Calmon De Siqueira",
-   "rol": "Founder",
-   "sirket": "Neurovexis – Digital E-Commerce Platform",
-   "ulke": "BAE",
-   "sektor": "e-commerce"
-  },
-  {
    "isim": "Etienne Tricaud",
    "rol": "Founder",
    "sirket": "AREP",
@@ -3467,25 +3425,32 @@
    "sektor": ""
   },
   {
-   "isim": "Anup Narayanan",
-   "rol": "Founder",
-   "sirket": "Security Quotient",
-   "ulke": "BAE",
-   "sektor": "privacy"
-  },
-  {
-   "isim": "Anand Meena",
-   "rol": "Founder",
-   "sirket": "BlueMint Services",
-   "ulke": "BAE",
-   "sektor": "marketing"
-  },
-  {
    "isim": "Mohammed bin Rashid Al Maktoum",
    "rol": "Founder",
    "sirket": "Al Jalila Foundation",
    "ulke": "BAE",
    "sektor": ""
+  },
+  {
+   "isim": "Jérôme Aupin",
+   "rol": "Founder",
+   "sirket": "JAUPIN",
+   "ulke": "BAE",
+   "sektor": "eyewear"
+  },
+  {
+   "isim": "Paul Templeton",
+   "rol": "Founder",
+   "sirket": "Templeton Global Search",
+   "ulke": "BAE",
+   "sektor": "mining"
+  },
+  {
+   "isim": "Nejc Soklic",
+   "rol": "Founder",
+   "sirket": "Dubai Prod",
+   "ulke": "BAE",
+   "sektor": "marketing"
   },
   {
    "isim": "Mohammed bin Rashid Al Maktoum",
@@ -3516,6 +3481,20 @@
    "sektor": ""
   },
   {
+   "isim": "Remoca Yiran Shi",
+   "rol": "Founder",
+   "sirket": "WeCarbon",
+   "ulke": "BAE",
+   "sektor": "artificial intelligence"
+  },
+  {
+   "isim": "Eric Yingchao Ma",
+   "rol": "Founder",
+   "sirket": "WeCarbon",
+   "ulke": "BAE",
+   "sektor": "artificial intelligence"
+  },
+  {
    "isim": "B. R. Shetty",
    "rol": "Founder",
    "sirket": "NMC Health",
@@ -3526,6 +3505,20 @@
    "isim": "Sultan Sooud Al-Qassemi",
    "rol": "Founder",
    "sirket": "Barjeel Art Foundation",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Abdelnour Boumediene",
+   "rol": "Founder",
+   "sirket": "DZ PRESTIGE FOR CAR RENTAL L.L.C S.O.C",
+   "ulke": "BAE",
+   "sektor": "car rental company"
+  },
+  {
+   "isim": "Eric P. Xing",
+   "rol": "Founder",
+   "sirket": "Institute of Foundation Models",
    "ulke": "BAE",
    "sektor": ""
   },
@@ -3565,9 +3558,23 @@
    "sektor": ""
   },
   {
+   "isim": "Denis Salatin",
+   "rol": "Founder",
+   "sirket": "Tolmete",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
    "isim": "Sultan bin Mohamed Al-Qasimi",
    "rol": "Founder",
    "sirket": "Sharjah Art Foundation",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Antonio De Rosa",
+   "rol": "Founder",
+   "sirket": "ADR Studio",
    "ulke": "BAE",
    "sektor": ""
   },
@@ -3579,18 +3586,11 @@
    "sektor": "sport"
   },
   {
-   "isim": "Khabib Nurmagomedov",
+   "isim": "Khalil Alsalim",
    "rol": "Founder",
-   "sirket": "Send Location",
+   "sirket": "Ravinaro",
    "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Sultan bin Mohamed Al-Qasimi",
-   "rol": "Founder",
-   "sirket": "Al Qasimia University",
-   "ulke": "BAE",
-   "sektor": ""
+   "sektor": "artificial intelligence"
   },
   {
    "isim": "Sultan bin Mohamed Al-Qasimi",
@@ -3600,18 +3600,25 @@
    "sektor": ""
   },
   {
-   "isim": "Anwesha Bose",
-   "rol": "Founder",
-   "sirket": "BlueMint Services",
-   "ulke": "BAE",
-   "sektor": "marketing"
-  },
-  {
    "isim": "Sultan bin Mohamed Al-Qasimi",
    "rol": "Founder",
    "sirket": "Sharjah English School",
    "ulke": "BAE",
    "sektor": ""
+  },
+  {
+   "isim": "Yazan Al Assadi",
+   "rol": "Founder",
+   "sirket": "Taron Media",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Fahed Bizzari",
+   "rol": "Founder",
+   "sirket": "Bellamy Alden",
+   "ulke": "BAE",
+   "sektor": "business and other management consultancy activities"
   },
   {
    "isim": "Hassan Jameel",
@@ -3640,6 +3647,216 @@
    "sirket": "Mashreq",
    "ulke": "BAE",
    "sektor": "financial services"
+  },
+  {
+   "isim": "Sumayyah Al Suwaidi",
+   "rol": "Entrepreneur",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Mohamed Hassan Al Suwaidi",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Hend Faisal Al Qassemi",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Gérard Depardieu",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Khadem al-Qubaisi",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Husam Mohamed Alameri",
+   "rol": "Entrepreneur",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Mohammed bin ham",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Khaled Salmeen",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Mohamed Juma Al Shamisi",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Noura Al Kaabi",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Amer Al Ahbabi",
+   "rol": "Entrepreneur",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Shipra Neeraj",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Ahmed bin Saeed Al Maktoum",
+   "rol": "Businessperson",
+   "sirket": "British University in Dubai",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Elissa Freiha",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Anas Bukhash",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Ahmed bin Saeed Al Maktoum",
+   "rol": "Businessperson",
+   "sirket": "Dubai Airports Company",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Ahmed bin Saeed Al Maktoum",
+   "rol": "Businessperson",
+   "sirket": "Dubai Aviation City Corporation",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Ahmed bin Saeed Al Maktoum",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Ahmed bin Saeed Al Maktoum",
+   "rol": "Businessperson",
+   "sirket": "Emirates NBD",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Sulaiman Al-Hattlan",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Hamda Alkhajeh",
+   "rol": "Entrepreneur",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Aisha Al-Nooman",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Rasha Al Danhani",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Sultan Al Jaber",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Anwar Mohammed Gargash",
+   "rol": "Businessperson",
+   "sirket": "United Arab Emirates University",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Andrey Melnichenko",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "George Nader",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Sulaiman Al-Fahim",
+   "rol": "Businessperson",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Muhammad ibn Sulayem",
+   "rol": "Entrepreneur",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
+  },
+  {
+   "isim": "Dr Abdulla Al Nuaimi",
+   "rol": "Entrepreneur",
+   "sirket": "",
+   "ulke": "BAE",
+   "sektor": ""
   },
   {
    "isim": "Sultan bin Ahmed Al Qasimi",
@@ -4175,216 +4392,6 @@
   },
   {
    "isim": "Najla Al Midfa",
-   "rol": "Entrepreneur",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Sumayyah Al Suwaidi",
-   "rol": "Entrepreneur",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Mohamed Hassan Al Suwaidi",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Hend Faisal Al Qassemi",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Gérard Depardieu",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Khadem al-Qubaisi",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Husam Mohamed Alameri",
-   "rol": "Entrepreneur",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Mohammed bin ham",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Khaled Salmeen",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Mohamed Juma Al Shamisi",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Noura Al Kaabi",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Amer Al Ahbabi",
-   "rol": "Entrepreneur",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Shipra Neeraj",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Ahmed bin Saeed Al Maktoum",
-   "rol": "Businessperson",
-   "sirket": "British University in Dubai",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Elissa Freiha",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Anas Bukhash",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Ahmed bin Saeed Al Maktoum",
-   "rol": "Businessperson",
-   "sirket": "Dubai Airports Company",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Ahmed bin Saeed Al Maktoum",
-   "rol": "Businessperson",
-   "sirket": "Dubai Aviation City Corporation",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Ahmed bin Saeed Al Maktoum",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Ahmed bin Saeed Al Maktoum",
-   "rol": "Businessperson",
-   "sirket": "Emirates NBD",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Sulaiman Al-Hattlan",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Hamda Alkhajeh",
-   "rol": "Entrepreneur",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Aisha Al-Nooman",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Rasha Al Danhani",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Sultan Al Jaber",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Anwar Mohammed Gargash",
-   "rol": "Businessperson",
-   "sirket": "United Arab Emirates University",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Andrey Melnichenko",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "George Nader",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Sulaiman Al-Fahim",
-   "rol": "Businessperson",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Muhammad ibn Sulayem",
-   "rol": "Entrepreneur",
-   "sirket": "",
-   "ulke": "BAE",
-   "sektor": ""
-  },
-  {
-   "isim": "Dr Abdulla Al Nuaimi",
    "rol": "Entrepreneur",
    "sirket": "",
    "ulke": "BAE",
