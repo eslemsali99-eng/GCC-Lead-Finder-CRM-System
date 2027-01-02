@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02 05:12",
- "total": 1150,
+ "updated": "2027-01-02 13:18",
+ "total": 1151,
  "leads": [
   {
    "isim": "Khalaf Ahmad Al Habtoor",
@@ -14947,6 +14947,19 @@
    "sektor": "",
    "email": "",
    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ahmed%20Ben%20Chaibah",
+   "web": "",
+   "kaynak": "wikidata",
+   "kabul": "none",
+   "son_temas": ""
+  },
+  {
+   "isim": "Mungi Adlan",
+   "rol": "CEO",
+   "sirket": "Castilion Realty L.L.C.",
+   "ulke": "BAE",
+   "sektor": "real estate industry",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mungi%20Adlan%20Castilion%20Realty%20L.L.C.",
    "web": "",
    "kaynak": "wikidata",
    "kabul": "none",
